@@ -40,6 +40,7 @@ Python, TensorFlow / Keras, Scikit-learn, Pandas, Streamlit, Google Colab
 git clone https://github.com/shiv2899/TruthNet.git
 cd TruthNet
 pip install -r requirements.txt
+conda activate truthnet
 streamlit run app.py
 ```
 Then open `http://localhost:8501`, paste a news article and click **Check News**.
